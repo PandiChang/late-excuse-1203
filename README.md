@@ -1,0 +1,3 @@
+[![make.fun competition](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
+[![make.fun rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/PandiChang/late-excuse-1203/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/PandiChang/late-excuse-1203/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
